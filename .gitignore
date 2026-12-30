@@ -1,0 +1,19 @@
+# 大文件通过 GitHub Release / LFS 托管，不进 git 历史
+*.apk
+*.aab
+*.ipa
+*.zip
+*.hex
+*.bin
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.sch
+*.kicad_sch
+*.kicad_pcb
+*.brd
+*.gbr
+*.zip

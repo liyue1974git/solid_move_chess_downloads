@@ -19,7 +19,7 @@
 ## 2. 固定下载链接
 
 ```
-https://github.com/liyue1974git/solidmove_downloads/releases/download/apk/SolidMoveChess-2.0.4-24.apk
+https://github.com/liyue1974git/solid_move_chess_downloads/releases/download/apk/SolidMoveChess-2.0.4-24.apk
 ```
 
 因为 tag 固定为 `apk`，**每次发新版只需替换同名资产，链接永不失效**。

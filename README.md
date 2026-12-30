@@ -8,7 +8,7 @@
 
 | 资源 | 平台 / 版本 | 大小 | 下载 |
 |---|---|---|---|
-| SOLID MOVE eBOARD APK | Android 7.0+ · v2.0.4 (build 24) | ~101 MB | [下载](https://github.com/liyue1974git/solidmove_downloads/releases/download/apk/SolidMoveChess-2.0.4-24.apk) |
+| SOLID MOVE eBOARD APK | Android 7.0+ · v2.0.4 (build 24) | ~101 MB | [下载](https://github.com/liyue1974git/solid_move_chess_downloads/releases/download/apk/SolidMoveChess-2.0.4-24.apk) |
 | iOS 版 | App Store | — | [App Store](https://apps.apple.com/app/id6830417799) |
 | Google Play 版 | Android | — | [Google Play](https://play.google.com/store/apps/details?id=com.solidmovechess.app) |
 
